@@ -4,55 +4,61 @@
   <meta charset="UTF-8" />
   <title>BrowseMate</title>
   <link rel="stylesheet" href="popup.css" />
-  <style>
-    body {
-      width: 300px;
-      margin: 0;
-      padding: 16px;
-      box-sizing: border-box;
-      background: #121212;
-      color: #ffffff;
-      font-family: Arial, sans-serif;
-    }
-    h1 {
-      margin: 0 0 4px;
-      font-size: 22px;
-    }
-    p {
-      margin: 0 0 16px;
-      color: #bbbbbb;
-    }
-    button {
-      display: block;
-      width: 100%;
-      margin: 8px 0;
-      padding: 10px 12px;
-      border: 0;
-      border-radius: 8px;
-      background: #2a2a2a;
-      color: #ffffff;
-      font-size: 14px;
-      cursor: pointer;
-      text-align: left;
-    }
-    button:hover {
-      background: #3a3a3a;
-    }
-    #msg {
-      margin-top: 12px;
-      color: #bbbbbb;
-      font-size: 13px;
-    }
-  </style>
 </head>
 <body>
-  <h1>BrowseMate</h1>
-  <p>Your browsing helper</p>
-  <button id="shot">Screenshot</button>
-  <button id="ad">Ad-block ON</button>
-  <button id="price">Price Check</button>
-  <button id="video">Video Helper</button>
+  <header class="header">
+    <div class="logo">B</div>
+    <div class="header-text">
+      <h1>BrowseMate</h1>
+      <p>All your browsing tools in one place</p>
+    </div>
+  </header>
+
+  <main class="cards">
+    <button class="card" id="shot">
+      <span class="icon">📸</span>
+      <span class="card-text">
+        <strong>Screenshot</strong>
+        <small>Capture full page or area</small>
+      </span>
+      <span class="chevron">›</span>
+    </button>
+
+    <button class="card" id="ad" aria-pressed="true">
+      <span class="icon">🛡️</span>
+      <span class="card-text">
+        <strong>Ad-block <span class="badge">ON</span></strong>
+        <small>Ads blocked on this page</small>
+      </span>
+      <span class="toggle on"><span class="knob"></span></span>
+    </button>
+
+    <button class="card" id="price">
+      <span class="icon">🏷️</span>
+      <span class="card-text">
+        <strong>Price Check</strong>
+        <small>Compare prices across stores</small>
+      </span>
+      <span class="chevron">›</span>
+    </button>
+
+    <button class="card" id="video">
+      <span class="icon">🎬</span>
+      <span class="card-text">
+        <strong>Video Helper</strong>
+        <small>Download or speed control</small>
+      </span>
+      <span class="chevron">›</span>
+    </button>
+  </main>
+
   <div id="msg"></div>
+
+  <footer class="footer">
+    <span>v1.0</span>
+    <a href="#" id="rate">★ Rate us</a>
+  </footer>
+
   <script src="popup.js"></script>
 </body>
 </html>
