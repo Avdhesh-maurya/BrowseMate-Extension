@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Avdhesh Tools",
+  "name": "BrowseMate",
   "version": "1.0.0",
   "description": "A small browser extension with handy everyday tools.",
   "permissions": ["activeTab", "storage", "declarativeNetRequest"],
@@ -9,7 +9,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Avdhesh Tools",
+    "default_title": "BrowseMate",
     "default_popup": "popup.html"
   },
   "content_scripts": [
