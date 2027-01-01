@@ -1,4 +1,4 @@
-# Avdhesh Tools Extension
+# BrowseMate
 
 A small Manifest V3 browser extension with handy everyday tools.
 
@@ -14,7 +14,7 @@ A small Manifest V3 browser extension with handy everyday tools.
 2. Open `chrome://extensions` in Chrome (or `edge://extensions` in Edge).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select this folder (the one containing `manifest.json`).
-5. Pin **Avdhesh Tools** from the extensions menu and click it to open the popup.
+5. Pin **BrowseMate** from the extensions menu and click it to open the popup.
 
 ## Files
 
